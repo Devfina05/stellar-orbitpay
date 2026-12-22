@@ -1,0 +1,1 @@
+{"name":"orbitpay","version":"1.0.0","type":"module","description":"Invoices humans and AI agents can pay on Stellar testnet","scripts":{"start":"node src/server.js","demo":"node src/demo.js","test":"node --test"},"dependencies":{"@stellar/stellar-sdk":"^13.0.0"}}

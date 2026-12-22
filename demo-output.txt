@@ -1,0 +1,30 @@
+
+> orbitpay@1.0.0 demo
+> node src/demo.js
+
+Funding testnet accounts via Friendbot...
+Invoice: {
+  "id": "OP-B38B1M6F",
+  "destination": "GAWFFXSCJ7CVY75QBXF4M5P57FRH4PG3KBDNE2U4BORPMOQGIF7Z3QFZ",
+  "amountXlm": "2.5000000",
+  "memo": "OP-B38B1M6F",
+  "description": "OrbitPay demo - logo design",
+  "createdAt": "2026-12-22T03:24:57.970Z",
+  "paymentUri": "web+stellar:pay?destination=GAWFFXSCJ7CVY75QBXF4M5P57FRH4PG3KBDNE2U4BORPMOQGIF7Z3QFZ&amount=2.5&memo=OP-B38B1M6F&memo_type=MEMO_TEXT&network_passphrase=Test%20SDF%20Network%20%3B%20September%202015"
+}
+Paid: {
+  hash: 'eebfff001abb0cfabb5e12ded1da6ed0c540784842f4c98b778a5eeed2e20c41',
+  ledger: 6377249,
+  from: 'GBCOLMETQJ2FJVBEHB5XZFYB3JGON6YWRC4DRFOOFFAIX6P7SF4M2FEL'
+}
+Receipt: {
+  "verified": true,
+  "hash": "eebfff001abb0cfabb5e12ded1da6ed0c540784842f4c98b778a5eeed2e20c41",
+  "memo": "OP-B38B1M6F",
+  "amount": "2.5000000",
+  "from": "GBCOLMETQJ2FJVBEHB5XZFYB3JGON6YWRC4DRFOOFFAIX6P7SF4M2FEL",
+  "to": "GAWFFXSCJ7CVY75QBXF4M5P57FRH4PG3KBDNE2U4BORPMOQGIF7Z3QFZ",
+  "successful": true,
+  "createdAt": "2026-12-22T03:25:02Z"
+}
+Explorer: https://stellar.expert/explorer/testnet/tx/eebfff001abb0cfabb5e12ded1da6ed0c540784842f4c98b778a5eeed2e20c41

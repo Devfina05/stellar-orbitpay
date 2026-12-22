@@ -1,0 +1,13 @@
+import * as StellarSdk from "@stellar/stellar-sdk";
+import {createInvoice,fundTestnet,payInvoice,verifyPayment} from "./orbitpay.js";
+const merchant=StellarSdk.Keypair.random(), payer=StellarSdk.Keypair.random();
+console.log("Funding testnet accounts via Friendbot...");
+await fundTestnet(merchant.publicKey()); await fundTestnet(payer.publicKey());
+const invoice=createInvoice({destination:merchant.publicKey(),amountXlm:"2.5",description:"OrbitPay demo - logo design"});
+console.log("Invoice:",JSON.stringify(invoice,null,2));
+const paid=await payInvoice({secret:payer.secret(),invoice});
+console.log("Paid:",paid);
+const receipt=await verifyPayment(invoice,paid.hash);
+console.log("Receipt:",JSON.stringify(receipt,null,2));
+console.log("Explorer: https://stellar.expert/explorer/testnet/tx/"+paid.hash);
+if(!receipt.verified) process.exit(1);
